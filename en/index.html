@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BalconyPig — Piglets on the Balcony</title>
+  <meta name="description" content="Meet Chrumka and Łatka, scroll through their morning and see how long it’ll take to reach your savings goal with a virtual piggy bank.">
+  <meta name="theme-color" content="#fffdf7">
+  <link rel="canonical" href="https://tomaszjader.github.io/balcony-pig/en/">
+  <link rel="alternate" hreflang="pl" href="https://tomaszjader.github.io/balcony-pig/">
+  <link rel="alternate" hreflang="en" href="https://tomaszjader.github.io/balcony-pig/en/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://tomaszjader.github.io/balcony-pig/zh/">
+  <link rel="alternate" hreflang="x-default" href="https://tomaszjader.github.io/balcony-pig/">
+  <meta property="og:url" content="https://tomaszjader.github.io/balcony-pig/en/">
+  <meta property="og:title" content="BalconyPig — Piglets on the Balcony">
+  <meta property="og:description" content="Two snouts, one balcony. Listen to Chrumka and Łatka on the fifth floor.">
+  <meta property="og:image" content="https://tomaszjader.github.io/balcony-pig/assets/balkon.jpg">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_GB">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../pig.svg" type="image/svg+xml">
+  <link rel="preload" href="../fonts/serif.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../style.css?v=2">
+  <script defer src="../app.js?v=2"></script>
+</head>
+<body id="start">
+<a class="skip" href="#swinki">Skip to content</a>
+<svg xmlns="http://www.w3.org/2000/svg" class="icons" aria-hidden="true">
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+  <symbol id="sound" viewBox="0 0 24 24"><path d="M3 10v4m4-8v12m5-15v18m5-15v12m4-8v4"/></symbol>
+  <symbol id="sun" viewBox="0 0 24 24"><path d="M2 17h20M6 21h12M6 17a6 6 0 0 1 12 0M12 3v4M3 7l3 3m15-3-3 3M1 13l2 1m20-1-2 1"/></symbol>
+</svg>
+<header>
+  <div class="bar">
+    <a class="brand" href="#start"><img src="../pig.svg" width="48" height="42" alt="">Balcony<span>Pig</span></a>
+    <nav id="nav" aria-label="Main menu">
+      <a href="#swinki">Meet the pigs</a>
+      <a href="#kalkulator">Piggy bank</a>
+      <a href="#pytania">FAQ</a>
+    </nav>
+    <a href="#kontakt" class="pill top">Contact <svg class="up"><use href="#arrow"/></svg></a>
+    <details class="language">
+      <summary aria-label="Choose language"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg>EN<i></i></summary>
+      <div>
+        <a href="../" lang="pl" hreflang="pl">Polski</a>
+        <a href="../en/" lang="en" hreflang="en" aria-current="page">English</a>
+        <a href="../zh/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a>
+      </div>
+    </details>
+    <button class="toggle" hidden aria-controls="nav" aria-expanded="false" aria-label="Menu"><i></i><i></i></button>
+  </div>
+</header>
+<main>
+  <section class="reel" aria-label="A morning with Chrumka and Łatka">
+    <div class="stage">
+      <div class="scene">
+        <img src="../assets/balkon.jpg" alt="Two pink piglets peek over a balcony wall among orange nasturtiums." fetchpriority="high" width="1920" height="1080">
+        <video playsinline preload="none" muted aria-hidden="true"></video>
+      </div>
+      <div class="intro">
+        <div class="kicker"><svg><use href="#sun"/></svg> Morning on the fifth floor</div>
+        <h1>Piglets on <br><em>the balcony.</em></h1>
+        <p>Chrumka starts. Łatka answers.<br>That’s our neighbourhood alarm clock.</p>
+        <div class="actions">
+          <a class="pill" href="#swinki">Meet the pigs <svg class="down"><use href="#arrow"/></svg></a>
+          <button id="listen" hidden><span><svg><use href="#sound"/></svg></span><b>Listen</b></button>
+        </div>
+        <span id="sound-status" role="status"></span>
+      </div>
+      <div class="strip" hidden>
+        <a href="#swinki" class="scroll"><svg class="down"><use href="#arrow"/></svg>Scroll to bring the scene to life</a>
+        <div class="meter" aria-hidden="true"><span id="time">0:00</span><i></i>0:05</div>
+      </div>
+    </div>
+  </section>
+  <section id="swinki" class="wrap duo">
+    <figure>
+      <img src="../assets/duet.jpg" alt="Chrumka and Łatka touch snouts beside a pot of nasturtiums." width="800" height="1001" loading="lazy">
+      <figcaption>Chrumka &amp; Łatka</figcaption>
+    </figure>
+    <div>
+      <div class="kicker">Around the neighbourhood</div>
+      <h2>Two snouts.<br><em>One plan.</em></h2>
+      <p>At seven in the morning, an oink rings out from the fifth floor. A second oink follows. Then comes a quiet little clink.</p>
+      <p>That’s Leon from across the street, dropping a five-złoty coin into his piggy bank. He’s made a deal with the piglets. Every time they wake him up, he puts something aside for his dream bike.</p>
+      <a class="link" href="#kalkulator">When can Leon buy his bike? <svg class="down"><use href="#arrow"/></svg></a>
+    </div>
+  </section>
+  <section id="kalkulator" class="savings">
+    <div class="wrap">
+      <div class="kicker">Savings calculator</div>
+      <h2>Your <em>piggy bank.</em></h2>
+      <p>Leon’s saving for a bike. What about you? Enter your goal to see how many days it’ll take.</p>
+      <form class="calc">
+        <div class="controls">
+          <label for="daily">Daily savings <output for="daily">PLN 5</output></label>
+          <input type="range" id="daily" min="1" max="100" value="5">
+          <label for="days">Number of days <output for="days">30</output></label>
+          <input type="range" id="days" min="1" max="365" value="30">
+          <label for="goal">My goal <span class="number"><input type="number" step="0.01" min="0.01" max="999999" value="1500" required inputmode="decimal" id="goal"> PLN</span></label>
+          <small>Start with an empty piggy bank and add the same amount every day.</small>
+          <button type="reset">Reset</button>
+        </div>
+        <div class="result" aria-live="polite" aria-atomic="true">
+          <h3>You’ll have saved</h3>
+          <strong id="saved">PLN 150</strong>
+          <progress value="10" max="100" aria-label="Progress towards your goal"></progress>
+          <div class="split">Still to save <b id="missing">PLN 1,350</b></div>
+          <div class="split">Total days to reach your goal <b id="duration">300 days</b></div>
+          <p id="verdict">After that, you’ll need another 270 days.</p>
+        </div>
+      </form>
+    </div>
+  </section>
+  <section class="wrap duo faq" id="pytania">
+    <div>
+      <div class="kicker">Questions from the neighbours</div>
+      <h2>Who’s <em>oinking?</em></h2>
+      <details open><summary>How can I tell Chrumka and Łatka apart?</summary>
+        <p>Łatka has a dark patch by her eye. Chrumka is pink all over and always gets the first oink in.</p></details>
+      <details><summary>Do the piglets really live on a balcony?</summary>
+        <p>Only in our story. We made the photos and film with Higgsfield. Their ceramic cousin lives on Leon’s balcony. She’s a piggy bank.</p></details>
+      <details><summary>How can I hear the morning duet?</summary>
+        <p>Choose “Listen” at the top to play the film with sound. Scrolling moves the film forwards or backwards in silence. With reduced motion on, the film only plays when you start it.</p></details>
+      <details><summary>How does the piggy bank work?</summary>
+        <p>We multiply your daily savings by the number of days. To find the time needed, we divide your goal by the daily amount and round up to a whole day. Your first deposit counts as day one. The calculator doesn’t take payments.</p></details>
+    </div>
+    <figure><img src="../assets/skarbonka.jpg" alt="A pink ceramic piggy bank and coins on a wooden balcony table." width="720" height="901" loading="lazy"></figure>
+  </section>
+  <section id="kontakt">
+    <div class="wrap duo">
+      <div><div class="kicker">Contact</div>
+        <h2>Post for<br><em>the piglets.</em></h2>
+        <p>What should happen on the fifth floor tomorrow? Send your idea to the creator of BalconyPig.</p>
+        <a class="link" href="mailto:tomasz.jader@gmail.com">tomasz.jader@gmail.com <svg class="up"><use href="#arrow"/></svg></a>
+      </div>
+      <form id="letter" hidden>
+        <label for="name">Name</label><input id="name" autocomplete="given-name" required maxlength="60" placeholder="What’s your name?">
+        <label for="message">Message</label><textarea id="message" rows="4" required maxlength="1000" placeholder="Dear Chrumka and Łatka…"></textarea>
+        <div class="actions"><button type="submit" class="pill">Open email app <svg class="up"><use href="#arrow"/></svg></button>
+        <button id="copy" type="button">Copy message</button></div>
+        <small role="status">You’ll review and send the message in your email app.</small>
+      </form>
+    </div>
+  </section>
+</main>
+<footer class="wrap">
+  <a class="brand" href="#start"><img src="../pig.svg" alt="" width="44" height="40">Balcony<span>Pig</span></a>
+  <a href="https://tomaszjader.github.io/balcony-cow/en/">Meet Mućka at BalconyCow ↗</a>
+  <a href="https://tomaszjader.github.io/balcony-farm/en/">Visit BalconyFarm ↗</a>
+  <a href="#start">Back to top ↑</a>
+</footer>
+</body>
+</html>
